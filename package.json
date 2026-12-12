@@ -1,0 +1,8 @@
+{
+  "name": "humanizer",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.20.0"
+  }
+}
